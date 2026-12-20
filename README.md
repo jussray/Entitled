@@ -2,7 +2,7 @@
 
 ## Current source evidence — 2026-12-20
 
-**Current main:** `4f72a87438386b5d0129cf72de9a3835f906f3b2`. Exact-main CI passed; the exact-main Governance workflow failed.
+**Application-code commit audited:** `4f72a87438386b5d0129cf72de9a3835f906f3b2`. This README status addition is documentation-only. Exact-main CI passed; the exact-main Governance workflow failed.
 
 This repository contains the bounded ruleset/evidence determination product and local tests. Its separate Base44 app/runtime is not verified by source CI. A determination is not an official decision, legal right, benefit award, or authorization. Governance failure must remain visible; do not describe this as a fully governed or launched service.
 
